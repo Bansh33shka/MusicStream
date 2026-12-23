@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409228177456",
+    "project_id": "musicstream-a629a",
+    "storage_bucket": "musicstream-a629a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409228177456:android:2c549db121610806e07df5",
+        "android_client_info": {
+          "package_name": "com.example.musicstream"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS6a1mlCeHzWtyRmGmvo4GDYUblLPZ3aI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
